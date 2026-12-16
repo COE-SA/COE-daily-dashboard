@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-16 04:15",
+    "last_updated": "2026-12-16 17:17",
     "yesterday": "2026-12-15",
     "dob": "2026-12-14",
     "mtd_start": "2026-12-01",
@@ -87,7 +87,7 @@
         "avg": 70.3,
         "discount": 0
       },
-      "not used": {
+      "Almohammaday": {
         "revenue": 5414.5,
         "orders": 71,
         "avg": 76.3,
@@ -131,7 +131,7 @@
         "avg": 75.9,
         "discount": 0
       },
-      "not used": {
+      "Almohammaday": {
         "revenue": 89674.25,
         "orders": 984,
         "avg": 91.1,
@@ -175,7 +175,7 @@
         "avg": 78.4,
         "discount": 0
       },
-      "not used": {
+      "Almohammaday": {
         "revenue": 43814.65,
         "orders": 488,
         "avg": 89.8,
@@ -216,15 +216,15 @@
   "channels": {
     "yesterday": {
       "ووك إن": {
-        "revenue": 13803.5,
-        "orders": 215,
-        "avg": 64.2,
+        "revenue": 14019.5,
+        "orders": 213,
+        "avg": 65.8,
         "discount": 0
       },
       "HungerStation": {
-        "revenue": 7376.6,
-        "orders": 98,
-        "avg": 75.3,
+        "revenue": 7268.6,
+        "orders": 99,
+        "avg": 73.4,
         "discount": 0
       },
       "Keeta": {
@@ -234,9 +234,9 @@
         "discount": 0
       },
       "Ninja": {
-        "revenue": 2182.0,
-        "orders": 27,
-        "avg": 80.8,
+        "revenue": 2074.0,
+        "orders": 28,
+        "avg": 74.1,
         "discount": 0
       },
       "Jahez": {
@@ -278,15 +278,15 @@
     },
     "mtd": {
       "ووك إن": {
-        "revenue": 244862.48,
-        "orders": 3465,
-        "avg": 70.7,
+        "revenue": 245078.48,
+        "orders": 3463,
+        "avg": 70.8,
         "discount": 0
       },
       "HungerStation": {
-        "revenue": 138981.1,
-        "orders": 1656,
-        "avg": 83.9,
+        "revenue": 138873.1,
+        "orders": 1657,
+        "avg": 83.8,
         "discount": 0
       },
       "Keeta": {
@@ -296,9 +296,9 @@
         "discount": 0
       },
       "Ninja": {
-        "revenue": 26531.0,
-        "orders": 310,
-        "avg": 85.6,
+        "revenue": 26423.0,
+        "orders": 311,
+        "avg": 85.0,
         "discount": 0
       },
       "Taker": {
@@ -376,12 +376,12 @@
         "delivery_ord": 25,
         "delivery_pct": 58.2
       },
-      "not used": {
-        "direct_rev": 2757.5,
-        "direct_ord": 40,
-        "delivery_rev": 2657.0,
-        "delivery_ord": 31,
-        "delivery_pct": 49.1
+      "Almohammaday": {
+        "direct_rev": 2973.5,
+        "direct_ord": 38,
+        "delivery_rev": 2441.0,
+        "delivery_ord": 33,
+        "delivery_pct": 45.1
       },
       "Wazeeriyah": {
         "direct_rev": 892.0,
@@ -427,12 +427,12 @@
         "delivery_ord": 181,
         "delivery_pct": 59.2
       },
-      "not used": {
-        "direct_rev": 24931.55,
-        "direct_ord": 275,
-        "delivery_rev": 18883.1,
-        "delivery_ord": 213,
-        "delivery_pct": 43.1
+      "Almohammaday": {
+        "direct_rev": 25147.55,
+        "direct_ord": 273,
+        "delivery_rev": 18667.1,
+        "delivery_ord": 215,
+        "delivery_pct": 42.6
       },
       "Wazeeriyah": {
         "direct_rev": 8817.1,
@@ -451,7 +451,7 @@
       "orders_this": 641,
       "avg_this": 78.4
     },
-    "not used": {
+    "Almohammaday": {
       "this_week": 43814.65,
       "prev_week": 40447.1,
       "growth_pct": 8.3,
