@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-17 12:44",
+    "last_updated": "2026-12-17 14:43",
     "yesterday": "2026-12-16",
     "dob": "2026-12-15",
     "mtd_start": "2026-12-01",
@@ -216,15 +216,15 @@
   "channels": {
     "yesterday": {
       "ووك إن": {
-        "revenue": 16768.05,
-        "orders": 235,
-        "avg": 71.4,
+        "revenue": 16960.55,
+        "orders": 236,
+        "avg": 71.9,
         "discount": 0
       },
       "HungerStation": {
-        "revenue": 9677.5,
-        "orders": 115,
-        "avg": 84.2,
+        "revenue": 9485.0,
+        "orders": 114,
+        "avg": 83.2,
         "discount": 0
       },
       "Keeta": {
@@ -278,14 +278,14 @@
     },
     "mtd": {
       "ووك إن": {
-        "revenue": 261846.53,
-        "orders": 3698,
+        "revenue": 262039.03,
+        "orders": 3699,
         "avg": 70.8,
         "discount": 0
       },
       "HungerStation": {
-        "revenue": 148550.6,
-        "orders": 1772,
+        "revenue": 148358.1,
+        "orders": 1771,
         "avg": 83.8,
         "discount": 0
       },
@@ -377,11 +377,11 @@
         "delivery_pct": 84.1
       },
       "Almohammaday": {
-        "direct_rev": 3573.5,
-        "direct_ord": 49,
-        "delivery_rev": 2315.5,
-        "delivery_ord": 26,
-        "delivery_pct": 39.3
+        "direct_rev": 3766.0,
+        "direct_ord": 50,
+        "delivery_rev": 2123.0,
+        "delivery_ord": 25,
+        "delivery_pct": 36.1
       },
       "Marwah": {
         "direct_rev": 3000.5,
@@ -428,11 +428,11 @@
         "delivery_pct": 56.3
       },
       "Almohammaday": {
-        "direct_rev": 25145.55,
-        "direct_ord": 281,
-        "delivery_rev": 18376.6,
-        "delivery_ord": 211,
-        "delivery_pct": 42.2
+        "direct_rev": 25338.05,
+        "direct_ord": 282,
+        "delivery_rev": 18184.1,
+        "delivery_ord": 210,
+        "delivery_pct": 41.8
       },
       "Marwah": {
         "direct_rev": 19385.2,
