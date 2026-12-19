@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-12-19 12:08",
+    "last_updated": "2026-12-19 13:48",
     "yesterday": "2026-12-18",
     "dob": "2026-12-17",
     "mtd_start": "2026-12-01",
@@ -216,27 +216,27 @@
   "channels": {
     "yesterday": {
       "ووك إن": {
-        "revenue": 19581.6,
-        "orders": 250,
-        "avg": 78.3,
+        "revenue": 19641.6,
+        "orders": 249,
+        "avg": 78.9,
         "discount": 0
       },
       "HungerStation": {
-        "revenue": 11696.0,
-        "orders": 120,
-        "avg": 97.5,
+        "revenue": 11561.0,
+        "orders": 118,
+        "avg": 98.0,
         "discount": 0
       },
       "Keeta": {
-        "revenue": 5228.6,
-        "orders": 62,
-        "avg": 84.3,
+        "revenue": 5213.6,
+        "orders": 64,
+        "avg": 81.5,
         "discount": 0
       },
       "Ninja": {
-        "revenue": 2669.0,
-        "orders": 26,
-        "avg": 102.7,
+        "revenue": 2759.0,
+        "orders": 27,
+        "avg": 102.2,
         "discount": 0
       },
       "Taker": {
@@ -278,26 +278,26 @@
     },
     "mtd": {
       "ووك إن": {
-        "revenue": 306296.66,
-        "orders": 4225,
+        "revenue": 306356.66,
+        "orders": 4224,
         "avg": 72.5,
         "discount": 0
       },
       "HungerStation": {
-        "revenue": 171657.7,
-        "orders": 2026,
+        "revenue": 171522.7,
+        "orders": 2024,
         "avg": 84.7,
         "discount": 0
       },
       "Keeta": {
-        "revenue": 96645.8,
-        "orders": 1233,
-        "avg": 78.4,
+        "revenue": 96630.8,
+        "orders": 1235,
+        "avg": 78.2,
         "discount": 0
       },
       "Ninja": {
-        "revenue": 33482.0,
-        "orders": 387,
+        "revenue": 33572.0,
+        "orders": 388,
         "avg": 86.5,
         "discount": 0
       },
@@ -377,11 +377,11 @@
         "delivery_pct": 56.4
       },
       "Hamadaniyyah": {
-        "direct_rev": 3392.0,
-        "direct_ord": 45,
-        "delivery_rev": 4648.6,
-        "delivery_ord": 44,
-        "delivery_pct": 57.8
+        "direct_rev": 3452.0,
+        "direct_ord": 44,
+        "delivery_rev": 4588.6,
+        "delivery_ord": 45,
+        "delivery_pct": 57.1
       },
       "Defaa": {
         "direct_rev": 2481.0,
@@ -428,11 +428,11 @@
         "delivery_pct": 61.8
       },
       "Hamadaniyyah": {
-        "direct_rev": 17717.0,
-        "direct_ord": 240,
-        "delivery_rev": 20583.2,
-        "delivery_ord": 233,
-        "delivery_pct": 53.7
+        "direct_rev": 17777.0,
+        "direct_ord": 239,
+        "delivery_rev": 20523.2,
+        "delivery_ord": 234,
+        "delivery_pct": 53.6
       },
       "Defaa": {
         "direct_rev": 14536.69,
