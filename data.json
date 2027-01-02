@@ -1,10 +1,10 @@
 {
   "meta": {
-    "last_updated": "2027-01-01 16:42",
-    "yesterday": "2026-12-31",
-    "dob": "2026-12-30",
+    "last_updated": "2027-01-02 13:17",
+    "yesterday": "2027-01-01",
+    "dob": "2026-12-31",
     "mtd_start": "2027-01-01",
-    "week_start": "2026-12-25",
+    "week_start": "2026-12-26",
     "app_fees": {
       "HungerStation": {
         "fee": 0.16,
@@ -55,117 +55,160 @@
   },
   "summary": {
     "yesterday": {
-      "revenue": 109385.85,
-      "orders": 1201,
-      "avg": 91.1,
+      "revenue": 70331.81,
+      "orders": 788,
+      "avg": 89.3,
       "discount": 0,
-      "dob_revenue": 44281.4,
-      "vs_dob_pct": 147.0
+      "dob_revenue": 109385.85,
+      "vs_dob_pct": -35.7
     },
     "mtd": {
-      "revenue": 0,
-      "orders": 0,
-      "avg": 0,
+      "revenue": 70331.81,
+      "orders": 788,
+      "avg": 89.3,
       "discount": 0,
-      "vs_prev_pct": -100.0,
+      "vs_prev_pct": 101.4,
       "prev_mtd_revenue": 34919.3
     },
     "week": {
-      "revenue": 334917.1,
-      "orders": 3972,
+      "revenue": 361278.29,
+      "orders": 4285,
       "avg": 84.3,
       "discount": 0,
-      "prev_week_revenue": 245644.02,
-      "vs_prev_pct": 36.3
+      "prev_week_revenue": 247045.94,
+      "vs_prev_pct": 46.2
     }
   },
   "branches": {
     "yesterday": {
-      "Almohammaday": {
-        "revenue": 20959.75,
-        "orders": 193,
-        "avg": 108.6,
-        "discount": 0
-      },
-      "Marwah": {
-        "revenue": 17563.5,
-        "orders": 198,
-        "avg": 88.7,
-        "discount": 0
-      },
       "Ajaweed": {
-        "revenue": 17303.0,
-        "orders": 207,
-        "avg": 83.6,
-        "discount": 0
-      },
-      "Hamadaniyyah": {
-        "revenue": 15523.0,
-        "orders": 169,
-        "avg": 91.9,
-        "discount": 0
-      },
-      "Defaa": {
-        "revenue": 14941.75,
-        "orders": 165,
-        "avg": 90.6,
-        "discount": 0
-      },
-      "Safa": {
-        "revenue": 12240.75,
-        "orders": 133,
-        "avg": 92.0,
-        "discount": 0
-      },
-      "Wazeeriyah": {
-        "revenue": 10854.1,
-        "orders": 136,
-        "avg": 79.8,
-        "discount": 0
-      }
-    },
-    "mtd": {},
-    "week": {
-      "Almohammaday": {
-        "revenue": 58566.05,
-        "orders": 589,
-        "avg": 99.4,
-        "discount": 0
-      },
-      "Marwah": {
-        "revenue": 56518.5,
-        "orders": 665,
-        "avg": 85.0,
-        "discount": 0
-      },
-      "Ajaweed": {
-        "revenue": 54465.7,
-        "orders": 690,
-        "avg": 78.9,
-        "discount": 0
-      },
-      "Hamadaniyyah": {
-        "revenue": 53948.87,
-        "orders": 647,
-        "avg": 83.4,
-        "discount": 0
-      },
-      "Defaa": {
-        "revenue": 43679.93,
-        "orders": 529,
+        "revenue": 16265.0,
+        "orders": 197,
         "avg": 82.6,
         "discount": 0
       },
+      "Marwah": {
+        "revenue": 12110.5,
+        "orders": 129,
+        "avg": 93.9,
+        "discount": 0
+      },
+      "Hamadaniyyah": {
+        "revenue": 11728.7,
+        "orders": 124,
+        "avg": 94.6,
+        "discount": 0
+      },
+      "Almohammaday": {
+        "revenue": 8873.0,
+        "orders": 95,
+        "avg": 93.4,
+        "discount": 0
+      },
+      "Defaa": {
+        "revenue": 8533.16,
+        "orders": 104,
+        "avg": 82.0,
+        "discount": 0
+      },
       "Safa": {
-        "revenue": 37166.25,
-        "orders": 440,
-        "avg": 84.5,
+        "revenue": 6913.95,
+        "orders": 69,
+        "avg": 100.2,
         "discount": 0
       },
       "Wazeeriyah": {
-        "revenue": 30571.8,
-        "orders": 412,
-        "avg": 74.2,
+        "revenue": 5907.5,
+        "orders": 70,
+        "avg": 84.4,
+        "discount": 0
+      }
+    },
+    "mtd": {
+      "Ajaweed": {
+        "revenue": 16265.0,
+        "orders": 197,
+        "avg": 82.6,
+        "discount": 0
+      },
+      "Marwah": {
+        "revenue": 12110.5,
+        "orders": 129,
+        "avg": 93.9,
+        "discount": 0
+      },
+      "Hamadaniyyah": {
+        "revenue": 11728.7,
+        "orders": 124,
+        "avg": 94.6,
+        "discount": 0
+      },
+      "Almohammaday": {
+        "revenue": 8873.0,
+        "orders": 95,
+        "avg": 93.4,
+        "discount": 0
+      },
+      "Defaa": {
+        "revenue": 8533.16,
+        "orders": 104,
+        "avg": 82.0,
+        "discount": 0
+      },
+      "Safa": {
+        "revenue": 6913.95,
+        "orders": 69,
+        "avg": 100.2,
+        "discount": 0
+      },
+      "Wazeeriyah": {
+        "revenue": 5907.5,
+        "orders": 70,
+        "avg": 84.4,
+        "discount": 0
+      }
+    },
+    "week": {
+      "Ajaweed": {
+        "revenue": 64169.2,
+        "orders": 813,
+        "avg": 78.9,
+        "discount": 0
+      },
+      "Marwah": {
+        "revenue": 60067.0,
+        "orders": 709,
+        "avg": 84.7,
+        "discount": 0
+      },
+      "Almohammaday": {
+        "revenue": 59483.55,
+        "orders": 608,
+        "avg": 97.8,
+        "discount": 0
+      },
+      "Hamadaniyyah": {
+        "revenue": 57794.4,
+        "orders": 675,
+        "avg": 85.6,
+        "discount": 0
+      },
+      "Defaa": {
+        "revenue": 46884.64,
+        "orders": 581,
+        "avg": 80.7,
+        "discount": 0
+      },
+      "Safa": {
+        "revenue": 40011.7,
+        "orders": 464,
+        "avg": 86.2,
+        "discount": 0
+      },
+      "Wazeeriyah": {
+        "revenue": 32867.8,
+        "orders": 435,
+        "avg": 75.6,
         "discount": 0
       }
     }
@@ -173,57 +216,57 @@
   "channels": {
     "yesterday": {
       "ووك إن": {
-        "revenue": 43014.5,
-        "orders": 542,
-        "avg": 79.4,
+        "revenue": 27940.26,
+        "orders": 350,
+        "avg": 79.8,
         "discount": 0
       },
       "HungerStation": {
-        "revenue": 31791.1,
-        "orders": 301,
-        "avg": 105.6,
+        "revenue": 17213.8,
+        "orders": 176,
+        "avg": 97.8,
         "discount": 0
       },
       "Keeta": {
-        "revenue": 16572.0,
-        "orders": 188,
-        "avg": 88.1,
-        "discount": 0
-      },
-      "Ninja": {
-        "revenue": 5893.0,
-        "orders": 66,
-        "avg": 89.3,
+        "revenue": 11867.0,
+        "orders": 137,
+        "avg": 86.6,
         "discount": 0
       },
       "Taker": {
-        "revenue": 5833.25,
-        "orders": 55,
-        "avg": 106.1,
+        "revenue": 4727.75,
+        "orders": 42,
+        "avg": 112.6,
+        "discount": 0
+      },
+      "Ninja": {
+        "revenue": 3837.0,
+        "orders": 37,
+        "avg": 103.7,
         "discount": 0
       },
       "Jahez": {
-        "revenue": 3193.0,
-        "orders": 30,
-        "avg": 106.4,
+        "revenue": 2995.0,
+        "orders": 32,
+        "avg": 93.6,
         "discount": 0
       },
       "TheChefz": {
-        "revenue": 2464.0,
-        "orders": 16,
-        "avg": 154.0,
+        "revenue": 1254.0,
+        "orders": 11,
+        "avg": 114.0,
         "discount": 0
       },
       "Mrsool": {
-        "revenue": 340.0,
-        "orders": 1,
-        "avg": 340.0,
+        "revenue": 497.0,
+        "orders": 3,
+        "avg": 165.7,
         "discount": 0
       },
       "Mr.Mandoob": {
-        "revenue": 285.0,
-        "orders": 2,
-        "avg": 142.5,
+        "revenue": 0,
+        "orders": 0,
+        "avg": 0,
         "discount": 0
       },
       "ToYou": {
@@ -235,45 +278,51 @@
     },
     "mtd": {
       "ووك إن": {
-        "revenue": 0,
-        "orders": 0,
-        "avg": 0,
+        "revenue": 27940.26,
+        "orders": 350,
+        "avg": 79.8,
         "discount": 0
       },
       "HungerStation": {
-        "revenue": 0,
-        "orders": 0,
-        "avg": 0,
+        "revenue": 17213.8,
+        "orders": 176,
+        "avg": 97.8,
         "discount": 0
       },
       "Keeta": {
-        "revenue": 0,
-        "orders": 0,
-        "avg": 0,
-        "discount": 0
-      },
-      "Ninja": {
-        "revenue": 0,
-        "orders": 0,
-        "avg": 0,
+        "revenue": 11867.0,
+        "orders": 137,
+        "avg": 86.6,
         "discount": 0
       },
       "Taker": {
-        "revenue": 0,
-        "orders": 0,
-        "avg": 0,
+        "revenue": 4727.75,
+        "orders": 42,
+        "avg": 112.6,
+        "discount": 0
+      },
+      "Ninja": {
+        "revenue": 3837.0,
+        "orders": 37,
+        "avg": 103.7,
         "discount": 0
       },
       "Jahez": {
-        "revenue": 0,
-        "orders": 0,
-        "avg": 0,
+        "revenue": 2995.0,
+        "orders": 32,
+        "avg": 93.6,
+        "discount": 0
+      },
+      "TheChefz": {
+        "revenue": 1254.0,
+        "orders": 11,
+        "avg": 114.0,
         "discount": 0
       },
       "Mrsool": {
-        "revenue": 0,
-        "orders": 0,
-        "avg": 0,
+        "revenue": 497.0,
+        "orders": 3,
+        "avg": 165.7,
         "discount": 0
       },
       "Mr.Mandoob": {
@@ -283,12 +332,6 @@
         "discount": 0
       },
       "ToYou": {
-        "revenue": 0,
-        "orders": 0,
-        "avg": 0,
-        "discount": 0
-      },
-      "TheChefz": {
         "revenue": 0,
         "orders": 0,
         "avg": 0,
@@ -299,156 +342,156 @@
   "branch_channels": {
     "yesterday": {
       "Marwah": {
-        "direct_rev": 7913.0,
-        "direct_ord": 101,
-        "delivery_rev": 9650.5,
-        "delivery_ord": 97,
-        "delivery_pct": 54.9
-      },
-      "Hamadaniyyah": {
-        "direct_rev": 6471.0,
-        "direct_ord": 86,
-        "delivery_rev": 9052.0,
-        "delivery_ord": 83,
-        "delivery_pct": 58.3
+        "direct_rev": 5391.75,
+        "direct_ord": 65,
+        "delivery_rev": 6718.75,
+        "delivery_ord": 64,
+        "delivery_pct": 55.5
       },
       "Wazeeriyah": {
-        "direct_rev": 3090.5,
-        "direct_ord": 49,
-        "delivery_rev": 7763.6,
-        "delivery_ord": 87,
-        "delivery_pct": 71.5
-      },
-      "Almohammaday": {
-        "direct_rev": 7560.0,
-        "direct_ord": 90,
-        "delivery_rev": 13399.75,
-        "delivery_ord": 103,
-        "delivery_pct": 63.9
+        "direct_rev": 2483.5,
+        "direct_ord": 33,
+        "delivery_rev": 3424.0,
+        "delivery_ord": 37,
+        "delivery_pct": 58.0
       },
       "Defaa": {
-        "direct_rev": 5766.0,
-        "direct_ord": 66,
-        "delivery_rev": 9175.75,
-        "delivery_ord": 99,
-        "delivery_pct": 61.4
+        "direct_rev": 3484.06,
+        "direct_ord": 47,
+        "delivery_rev": 5049.1,
+        "delivery_ord": 57,
+        "delivery_pct": 59.2
+      },
+      "Hamadaniyyah": {
+        "direct_rev": 5943.5,
+        "direct_ord": 70,
+        "delivery_rev": 5785.2,
+        "delivery_ord": 54,
+        "delivery_pct": 49.3
       },
       "Safa": {
-        "direct_rev": 4614.5,
-        "direct_ord": 58,
-        "delivery_rev": 7626.25,
-        "delivery_ord": 75,
-        "delivery_pct": 62.3
+        "direct_rev": 3194.95,
+        "direct_ord": 35,
+        "delivery_rev": 3719.0,
+        "delivery_ord": 34,
+        "delivery_pct": 53.8
+      },
+      "Almohammaday": {
+        "direct_rev": 4656.5,
+        "direct_ord": 53,
+        "delivery_rev": 4216.5,
+        "delivery_ord": 42,
+        "delivery_pct": 47.5
       },
       "Ajaweed": {
-        "direct_rev": 7599.5,
-        "direct_ord": 92,
-        "delivery_rev": 9703.5,
-        "delivery_ord": 115,
-        "delivery_pct": 56.1
+        "direct_rev": 2786.0,
+        "direct_ord": 47,
+        "delivery_rev": 13479.0,
+        "delivery_ord": 150,
+        "delivery_pct": 82.9
       }
     },
     "week": {
       "Marwah": {
-        "direct_rev": 28151.0,
-        "direct_ord": 347,
-        "delivery_rev": 28367.5,
-        "delivery_ord": 318,
-        "delivery_pct": 50.2
-      },
-      "Hamadaniyyah": {
-        "direct_rev": 23551.17,
-        "direct_ord": 329,
-        "delivery_rev": 30397.7,
-        "delivery_ord": 318,
-        "delivery_pct": 56.3
+        "direct_rev": 28725.75,
+        "direct_ord": 363,
+        "delivery_rev": 31341.25,
+        "delivery_ord": 346,
+        "delivery_pct": 52.2
       },
       "Wazeeriyah": {
-        "direct_rev": 11480.0,
-        "direct_ord": 184,
-        "delivery_rev": 19091.8,
-        "delivery_ord": 228,
-        "delivery_pct": 62.4
-      },
-      "Almohammaday": {
-        "direct_rev": 28249.3,
-        "direct_ord": 314,
-        "delivery_rev": 30316.75,
-        "delivery_ord": 275,
-        "delivery_pct": 51.8
+        "direct_rev": 12737.0,
+        "direct_ord": 197,
+        "delivery_rev": 20130.8,
+        "delivery_ord": 238,
+        "delivery_pct": 61.2
       },
       "Defaa": {
-        "direct_rev": 19369.43,
-        "direct_ord": 260,
-        "delivery_rev": 24310.5,
-        "delivery_ord": 269,
-        "delivery_pct": 55.7
+        "direct_rev": 20733.04,
+        "direct_ord": 283,
+        "delivery_rev": 26151.6,
+        "delivery_ord": 298,
+        "delivery_pct": 55.8
+      },
+      "Hamadaniyyah": {
+        "direct_rev": 26436.5,
+        "direct_ord": 351,
+        "delivery_rev": 31357.9,
+        "delivery_ord": 324,
+        "delivery_pct": 54.3
       },
       "Safa": {
-        "direct_rev": 15426.5,
-        "direct_ord": 213,
-        "delivery_rev": 21739.75,
-        "delivery_ord": 227,
-        "delivery_pct": 58.5
+        "direct_rev": 17243.95,
+        "direct_ord": 230,
+        "delivery_rev": 22767.75,
+        "delivery_ord": 234,
+        "delivery_pct": 56.9
+      },
+      "Almohammaday": {
+        "direct_rev": 29712.3,
+        "direct_ord": 330,
+        "delivery_rev": 29771.25,
+        "delivery_ord": 278,
+        "delivery_pct": 50.0
       },
       "Ajaweed": {
-        "direct_rev": 22949.95,
-        "direct_ord": 319,
-        "delivery_rev": 31515.75,
-        "delivery_ord": 371,
-        "delivery_pct": 57.9
+        "direct_rev": 24053.45,
+        "direct_ord": 338,
+        "delivery_rev": 40115.75,
+        "delivery_ord": 475,
+        "delivery_pct": 62.5
       }
     }
   },
   "branch_wow": {
-    "Almohammaday": {
-      "this_week": 58566.05,
-      "prev_week": 44784.23,
-      "growth_pct": 30.8,
-      "orders_this": 589,
-      "avg_this": 99.4
-    },
-    "Marwah": {
-      "this_week": 56518.5,
-      "prev_week": 37594.65,
-      "growth_pct": 50.3,
-      "orders_this": 665,
-      "avg_this": 85.0
-    },
     "Ajaweed": {
-      "this_week": 54465.7,
-      "prev_week": 43829.0,
-      "growth_pct": 24.3,
-      "orders_this": 690,
+      "this_week": 64169.2,
+      "prev_week": 41614.0,
+      "growth_pct": 54.2,
+      "orders_this": 813,
       "avg_this": 78.9
     },
+    "Marwah": {
+      "this_week": 60067.0,
+      "prev_week": 40086.15,
+      "growth_pct": 49.8,
+      "orders_this": 709,
+      "avg_this": 84.7
+    },
+    "Almohammaday": {
+      "this_week": 59483.55,
+      "prev_week": 46306.63,
+      "growth_pct": 28.5,
+      "orders_this": 608,
+      "avg_this": 97.8
+    },
     "Hamadaniyyah": {
-      "this_week": 53948.87,
-      "prev_week": 41851.15,
-      "growth_pct": 28.9,
-      "orders_this": 647,
-      "avg_this": 83.4
+      "this_week": 57794.4,
+      "prev_week": 41693.72,
+      "growth_pct": 38.6,
+      "orders_this": 675,
+      "avg_this": 85.6
     },
     "Defaa": {
-      "this_week": 43679.93,
-      "prev_week": 26223.96,
-      "growth_pct": 66.6,
-      "orders_this": 529,
-      "avg_this": 82.6
+      "this_week": 46884.64,
+      "prev_week": 26946.41,
+      "growth_pct": 74.0,
+      "orders_this": 581,
+      "avg_this": 80.7
     },
     "Safa": {
-      "this_week": 37166.25,
-      "prev_week": 31097.8,
-      "growth_pct": 19.5,
-      "orders_this": 440,
-      "avg_this": 84.5
+      "this_week": 40011.7,
+      "prev_week": 29629.3,
+      "growth_pct": 35.0,
+      "orders_this": 464,
+      "avg_this": 86.2
     },
     "Wazeeriyah": {
-      "this_week": 30571.8,
-      "prev_week": 20263.23,
-      "growth_pct": 50.9,
-      "orders_this": 412,
-      "avg_this": 74.2
+      "this_week": 32867.8,
+      "prev_week": 20769.73,
+      "growth_pct": 58.2,
+      "orders_this": 435,
+      "avg_this": 75.6
     }
   },
   "dow_analysis": {
@@ -499,17 +542,17 @@
         {
           "day": "Fri",
           "day_ar": "الجمعة",
-          "revenue": 57945.62,
-          "orders": 663,
-          "avg": 87.4,
+          "revenue": 83657.31,
+          "orders": 956,
+          "avg": 87.5,
           "discount": 0
         },
         {
           "day": "Sat",
           "day_ar": "السبت",
-          "revenue": 36838.35,
-          "orders": 427,
-          "avg": 86.3,
+          "revenue": 37487.85,
+          "orders": 447,
+          "avg": 83.9,
           "discount": 0
         }
       ],
@@ -519,9 +562,9 @@
         "avg": 77.5
       },
       "weekend_total": {
-        "revenue": 192680.32,
-        "orders": 2137,
-        "avg": 90.2
+        "revenue": 219041.51,
+        "orders": 2450,
+        "avg": 89.4
       }
     },
     "prev_week": {
@@ -571,17 +614,17 @@
         {
           "day": "Fri",
           "day_ar": "الجمعة",
-          "revenue": 44066.2,
-          "orders": 505,
-          "avg": 87.3,
+          "revenue": 43756.62,
+          "orders": 482,
+          "avg": 90.8,
           "discount": 0
         },
         {
           "day": "Sat",
           "day_ar": "السبت",
-          "revenue": 27917.4,
-          "orders": 343,
-          "avg": 81.4,
+          "revenue": 29628.9,
+          "orders": 352,
+          "avg": 84.2,
           "discount": 0
         }
       ],
@@ -591,9 +634,9 @@
         "avg": 79.1
       },
       "weekend_total": {
-        "revenue": 118559.59,
-        "orders": 1378,
-        "avg": 86.0
+        "revenue": 119961.51,
+        "orders": 1364,
+        "avg": 87.9
       }
     }
   },
@@ -602,84 +645,84 @@
       {
         "id": 2557,
         "name": "[112819] New Year Cake White-2027/كيكة السنة الجديدة",
-        "qty": 180.0,
-        "revenue": 27135.0,
+        "qty": 58.0,
+        "revenue": 8690.0,
         "code": "112819",
         "name_en": "[112819] New Year Cake White-2027/كيكة السنة الجديدة"
       },
       {
-        "id": 2454,
-        "name": "[112835] Create My Cake | اصنع كيكتي",
-        "qty": 88.0,
-        "revenue": 4972.0,
-        "code": "112835",
-        "name_en": "[112835] Create My Cake"
-      },
-      {
-        "id": 2467,
-        "name": "[112833] Lunch Cake Chocolate 2026|تشوكليت لنش كيك ",
-        "qty": 97.0,
-        "revenue": 4179.0,
-        "code": "112833",
-        "name_en": "[112833] Lunch Cake Chocolate 2026"
-      },
-      {
-        "id": 1723,
-        "name": "[110218] ردفلفت كيك/Red Velvet Cake - Large",
-        "qty": 23.0,
-        "revenue": 3801.0,
-        "code": "110218",
-        "name_en": "[110218] ردفلفت كيك/Red Velvet Cake - Large"
+        "id": 1714,
+        "name": "[110280] كيكة دريم/Dream Cake-  Medium",
+        "qty": 31.0,
+        "revenue": 3769.0,
+        "code": "110280",
+        "name_en": "[110280] كيكة دريم/Dream Cake-  Medium"
       },
       {
         "id": 1725,
         "name": "[110219] ردفلفت كيك/ Red Velvet Cake - Medium",
-        "qty": 32.0,
-        "revenue": 3720.0,
+        "qty": 29.0,
+        "revenue": 3425.0,
         "code": "110219",
         "name_en": "[110219] ردفلفت كيك/ Red Velvet Cake - Medium"
+      },
+      {
+        "id": 1701,
+        "name": "[110223] تشوكليت كيك/Chocolate Cake - Medium",
+        "qty": 26.0,
+        "revenue": 3296.0,
+        "code": "110223",
+        "name_en": "[110223] تشوكليت كيك/Chocolate Cake - Medium"
+      },
+      {
+        "id": 1934,
+        "name": "[111101] Occasion/ كيك مناسبات",
+        "qty": 2743.9,
+        "revenue": 2743.9,
+        "code": "111101",
+        "name_en": "[111101] Occasion/ كيك مناسبات"
       }
     ],
     "bot": [
       {
-        "id": 1919,
-        "name": "[121030] شمعة رقم9/Number 9 Silver / Gold",
-        "qty": 3.0,
-        "revenue": 18.0,
-        "code": "121030",
-        "name_en": "[121030] شمعة رقم9/Number 9 Silver / Gold"
-      },
-      {
         "id": 1859,
         "name": "[121272] شمعة زرقاء/Blue candle",
-        "qty": 3.0,
-        "revenue": 18.0,
+        "qty": 1.0,
+        "revenue": 6.0,
         "code": "121272",
         "name_en": "[121272] شمعة زرقاء/Blue candle"
       },
       {
-        "id": 1850,
-        "name": "[124002] قاعدة صغيرة /Styro Base Small",
+        "id": 2514,
+        "name": "[112844] The Truffle Cookies كوكيز ترفل",
         "qty": 1.0,
-        "revenue": 30.0,
-        "code": "124002",
-        "name_en": "[124002] قاعدة صغيرة /Styro Base Small"
+        "revenue": 11.0,
+        "code": "112844",
+        "name_en": "[112844] The Truffle Cookies كوكيز ترفل"
       },
       {
-        "id": 2442,
-        "name": "[110179] Pina Colada Jar Cake |بيناكولادا جار كيك  ",
-        "qty": 2.0,
-        "revenue": 36.0,
-        "code": "110179",
-        "name_en": "[110179] Pina Colada Jar Cake"
+        "id": 2516,
+        "name": "[112845] The Dark Cookies كوكيز دارك",
+        "qty": 1.0,
+        "revenue": 11.0,
+        "code": "112845",
+        "name_en": "[112845] The Dark Cookies كوكيز دارك"
       },
       {
-        "id": 2440,
-        "name": "[110180] Tiramisu Jar|تراميسيو جار كيك  ",
+        "id": 1918,
+        "name": "[121029] /8شمعة رقمNumber 8 Silver / Gold",
+        "qty": 4.0,
+        "revenue": 20.0,
+        "code": "121029",
+        "name_en": "[121029] /8شمعة رقمNumber 8 Silver / Gold"
+      },
+      {
+        "id": 2152,
+        "name": "[121293] تغريسة حروف/HBD topper",
         "qty": 2.0,
-        "revenue": 36.0,
-        "code": "110180",
-        "name_en": "[110180] Tiramisu Jar"
+        "revenue": 23.0,
+        "code": "121293",
+        "name_en": "[121293] تغريسة حروف/HBD topper"
       }
     ]
   },
@@ -688,8 +731,8 @@
       {
         "id": 2557,
         "name": "[112819] New Year Cake White-2027/كيكة السنة الجديدة",
-        "qty": 193.0,
-        "revenue": 28940.0,
+        "qty": 251.0,
+        "revenue": 37630.0,
         "code": "112819",
         "name_en": "[112819] New Year Cake White-2027/كيكة السنة الجديدة"
       },
@@ -697,33 +740,33 @@
         "id": 1725,
         "name": "[110219] ردفلفت كيك/ Red Velvet Cake - Medium",
         "qty": 148.0,
-        "revenue": 17220.0,
+        "revenue": 17280.0,
         "code": "110219",
         "name_en": "[110219] ردفلفت كيك/ Red Velvet Cake - Medium"
       },
       {
         "id": 1934,
         "name": "[111101] Occasion/ كيك مناسبات",
-        "qty": 14450.7,
-        "revenue": 14450.7,
+        "qty": 16196.7,
+        "revenue": 16196.65,
         "code": "111101",
         "name_en": "[111101] Occasion/ كيك مناسبات"
       },
       {
-        "id": 2454,
-        "name": "[112835] Create My Cake | اصنع كيكتي",
-        "qty": 243.0,
-        "revenue": 13607.0,
-        "code": "112835",
-        "name_en": "[112835] Create My Cake"
-      },
-      {
         "id": 1714,
         "name": "[110280] كيكة دريم/Dream Cake-  Medium",
-        "qty": 114.0,
-        "revenue": 13070.0,
+        "qty": 130.0,
+        "revenue": 15084.0,
         "code": "110280",
         "name_en": "[110280] كيكة دريم/Dream Cake-  Medium"
+      },
+      {
+        "id": 2454,
+        "name": "[112835] Create My Cake | اصنع كيكتي",
+        "qty": 235.0,
+        "revenue": 13105.0,
+        "code": "112835",
+        "name_en": "[112835] Create My Cake"
       }
     ],
     "bot": [
@@ -744,28 +787,28 @@
         "name_en": "[121269] كشف المولود/Gender Reveal Prop big"
       },
       {
-        "id": 2152,
-        "name": "[121293] تغريسة حروف/HBD topper",
-        "qty": 2.0,
-        "revenue": 20.0,
-        "code": "121293",
-        "name_en": "[121293] تغريسة حروف/HBD topper"
-      },
-      {
-        "id": 1859,
-        "name": "[121272] شمعة زرقاء/Blue candle",
-        "qty": 5.0,
-        "revenue": 30.0,
-        "code": "121272",
-        "name_en": "[121272] شمعة زرقاء/Blue candle"
-      },
-      {
         "id": 2156,
         "name": "[121300] شمعة ملونة/Multi Color Candle",
         "qty": 3.0,
         "revenue": 30.0,
         "code": "121300",
         "name_en": "[121300] شمعة ملونة/Multi Color Candle"
+      },
+      {
+        "id": 1813,
+        "name": "[122149] حلوى هيلوكاتي/Hello Kitty TIJ-HK Star Bag with candy 40g",
+        "qty": 1.0,
+        "revenue": 32.0,
+        "code": "122149",
+        "name_en": "[122149] حلوى هيلوكاتي/Hello Kitty TIJ-HK Star Bag with candy 40g"
+      },
+      {
+        "id": 2152,
+        "name": "[121293] تغريسة حروف/HBD topper",
+        "qty": 3.0,
+        "revenue": 33.0,
+        "code": "121293",
+        "name_en": "[121293] تغريسة حروف/HBD topper"
       }
     ]
   }
